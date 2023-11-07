@@ -1,1 +1,1 @@
-this is a footer
+[Club Website](https://hcp-uw.vercel.app/) | [Join Us](https://docs.google.com/forms/d/e/1FAIpQLScD_nQTRc2lFj7hyNvtOGA_qCb_7hrt7VdDooEnH0SpyfOgRw/viewform)
