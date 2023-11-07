@@ -1,8 +1,4 @@
-# Project Resources Wiki
-
-This wiki contains numerous resources for project teams. Feel free to use the resources found here to start your project.
-
-## Templates
+# Templates
 
 We've created several templates for project teams to use as a starting point. Using a template will reduce the time you spend writing boilerplate and troubleshooting the initialization of your project.
 
@@ -26,7 +22,7 @@ React is a popular JavaScript library for building user interfaces, particularly
 
 FastAPI is a high-performance Python web framework for building APIs. It leverages Python type hints for automatic documentation, validation, and serialization. With support for asynchronous programming, FastAPI enables efficient, scalable, and intuitive API development. It is also extremely intuitive and unopinionated, making it a good choice for both experienced developers who know what they want to build, and new developers who want to avoid steep learning curves.
 
-#### Links
+## Links
 - [React and FastAPI](https://github.com/hcp-uw/react-fastapi-starter-template)
 - [React Native and Express](https://github.com/hcp-uw/native-node-starter-template)
 - [Flutter and Dart](https://github.com/hcp-uw/Flutter-Dart-Template)
