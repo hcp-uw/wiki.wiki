@@ -6,4 +6,4 @@ This wiki is a source of technical resources for your team. If you want to leave
 
 We've created several templates for project teams to use as a starting point. Using a template will reduce the time you spend writing boilerplate and troubleshooting the initialization of your project.
 
-[More Info](...)
+[More Info](./Project Templates)
