@@ -12,7 +12,7 @@ React is a popular JavaScript library for building user interfaces, particularly
 
 ### Flutter
 
-Flutter is a popular mobile-app framework created by Google (now open source) and is able to create apps that run natively on Android, IOS, and the web from a single codebase! The Flutter framework uses the Dart programming language, which is very similar to Java. The Flutter engine however is written in C++, which it exposes as a Dart API to ensure that apps are very performant. Being built on widgets, it is super easy to create aa very good looking app with little lines of code because. Finally, Flutter as a front-end framework is super versatile because it too is state-based.
+Flutter is a popular mobile-app framework created by Google (now open source) and is able to create apps that run natively on Android, IOS, and the web from a single codebase! The Flutter framework uses the Dart programming language, which is very similar to Java. The Flutter engine however is written in C++, which it exposes as a Dart API to ensure that apps are very performant. Being built on widgets, it is super easy to create a very good looking app with very few lines of code. Finally, Flutter as a front-end framework is super versatile because it is state-based.
 
 ### Dart
 
